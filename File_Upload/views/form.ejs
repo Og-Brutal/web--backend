@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Form</title>
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Upload Form</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+      
+      <!-- Name field -->
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" placeholder="Enter your name" required 
+               >
+        
+       
+      </div>
+
+      <!-- Image file field -->
+      <div class="form-group">
+        <label for="file">Choose an image:</label>
+        <input type="file" name="file" id="file" multiple required
+               class="<%= fileError ? 'input-error' : '' %>">
+
+          <% if(fileError){ %>
+            <div class="error-msg"><%= fileError %></div>
+          <% } %>
+        
+      </div>
+
+      <!-- Doc file field -->
+      <div class="form-group">
+        <label for="file2">Choose a doc:</label>
+        <input type="file" name="file2" id="file2" multiple required
+               class="<%= file2Error ? 'input-error' : '' %>">
+    
+          <% if(file2Error){ %>
+            <div class="error-msg"><%= file2Error %></div>
+          <% } %>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

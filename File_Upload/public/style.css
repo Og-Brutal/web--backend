@@ -1,0 +1,106 @@
+/* General Body Styling */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1a1a1a; /* Dark background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+/* Card container */
+.card {
+  background: #000; /* black card */
+  border-radius: 12px;
+  padding: 30px 40px;
+  box-shadow: 0 10px 30px rgba(255, 0, 0, 0.4);
+  width: 350px;
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ff4d4d; /* red heading */
+  text-shadow: 1px 1px 5px rgba(255,0,0,0.6);
+}
+
+/* Input fields */
+.card input[type="text"],
+.card input[type="file"] {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ff4d4d;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+.card input::placeholder {
+  color: #ff9999;
+}
+
+/* Labels */
+.card label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #ff4d4d;
+}
+
+/* Submit button */
+.card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #ff1a1a, #b30000);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  opacity: 0.9;
+  box-shadow: 0 0 10px #ff1a1a;
+}
+
+/* File input styling */
+input[type="file"]::file-selector-button {
+  background: #ff1a1a;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #b30000;
+}
+/* Highlight input with error */
+.input-error {
+  border-color: #ff4d4d !important;
+  box-shadow: 0 0 5px #ff1a1a;
+}
+
+/* Error message styling */
+.error-msg {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* Optional: make input focus glow red even on error */
+.input-error:focus {
+  outline: none;
+  box-shadow: 0 0 8px #ff1a1a;
+}

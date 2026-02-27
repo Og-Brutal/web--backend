@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><%= title %></h1>
+    <% if(message){ %>
+         <p><%= message%></p>
+    <% }else{ %>
+        <span>message does not exist</span>
+    <% } %>
+
+    <table width="500px" border="1">
+        <% user.forEach(user => { %>
+            <tr>
+                <td><%= user.name %></td>
+                <td> <%= user.rollNo%> </td>
+            </tr>    
+        <% }); %>
+        
+    </table>
+</body>
+</html>
