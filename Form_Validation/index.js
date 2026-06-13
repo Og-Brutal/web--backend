@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // At least 1 special character 
 
-
+ 
 // if you apply multiple validators on one field you want to show that only one error use bail()
 
 let chainObjects=[
